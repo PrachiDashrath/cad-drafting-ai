@@ -2,6 +2,10 @@
 
 An AI-assisted Computer-Aided Design (CAD) drafting tool containerized with clean architecture.
 
+![CAD Drafting AI generating a drawing sheet from a 3D model](images/02-block-model-drawing-sheet.png)
+
+*CAD Drafting AI v0.1.0 — a STEP model loaded in the viewer (left) with its auto-generated Top / Front / Right / Isometric drawing sheet (right).*
+
 ## Directory Structure
 
 ```
@@ -44,3 +48,13 @@ cad_drafting_ai/
    ```bash
    python -m app.main
    ```
+
+## Screenshots
+
+![Cylindrical part with auto-generated dimensions](images/03-cylindrical-part-drawing.png)
+
+*A turned (cylindrical) part drafted automatically — projected views with dimensions (20.164 mm length, 6.164 mm) generated on an A3 sheet.*
+
+![STEP model imported in Creo Parametric](images/01-creo-step-import.png)
+
+*The source 3D model (hexagonal prism) imported from STEP in Creo Parametric — the kind of model CAD Drafting AI takes as input and converts into a 2D drafting sheet.*
